@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What are the main concerns of Ethical AI?",
+    "expected_paper": "EthicalAI.pdf"
+  },
+  {
+    "question": "What are the key findings related to AI ability?",
+    "expected_paper": "MeasuringAIAbility.pdf"
+  },
+  {
+    "question": "What role does AI play in healthcare?",
+    "expected_paper": "Thefutureof_Healthcare.pdf"
+  },
+  {
+    "question": "What are the research gaps discussed across the papers?",
+    "expected_paper": "multiple"
+  },
+  {
+    "question": "Compare the challenges discussed in the papers.",
+    "expected_paper": "multiple"
+  }
+]
