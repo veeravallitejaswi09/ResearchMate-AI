@@ -42,3 +42,24 @@ ResearchMate AI is a multi-agent RAG-based research assistant that helps users a
                     Research Papers
                            |
                       Ollama LLM
+## 🖥️ Application Screenshots
+
+### Home Screen
+
+![Home Screen](screenshots/Home1.png)
+
+### PDF Upload
+
+![PDF Upload](screenshots/Home2.png)
+
+### Research Chat
+
+![Research Chat](screenshots/Chat.png)
+
+### Paper Comparison
+
+![Paper Comparison](screenshots/Comparison.png)
+
+### Research Report
+
+![Research Report](screenshots/Report.png)
